@@ -2,7 +2,7 @@
 
 > Real-time aggregation & normalization of market pricing for US structured finance securities · **2014** · Python 2.7 + SQL
 
-**Role at the time:** Data Engineer · *(2014 — start of my Data Engineer → Senior Data Engineer years)*
+**Role at the time:** Data Researcher II · S&P Global (via Genpact) · *(2014)*
 **Type:** Portfolio case study — architecture & approach are representative; production code is proprietary.
 
 ---
@@ -64,7 +64,7 @@ flowchart LR
 
 ## Where this sits in my journey
 
-Part of my journey toward **Data & AI Platform Engineer** — the **2014 Foundations** stage, when I was a **Data Engineer** and the toolkit was just Python and SQL.
+Part of my journey toward **Staff Data Engineer**: the **2014 Foundations** stage, as a **Data Researcher II** at S&P Global, when the toolkit was just Python and SQL.
 
 ⏮ prev: _(start of the journey)_ · ⏭ next: [market-performance-analytics-python-ml](https://github.com/kamalakarpeta/market-performance-analytics-python-ml)
 Full journey: https://kamalakarpeta.github.io
